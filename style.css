@@ -1,0 +1,82 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: hsl(30, 38%, 92%);
+}
+
+p {
+  font-size: 14px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+  padding: 2em;
+}
+
+.perfume {
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: grey;
+}
+
+.main-paragraph {
+  line-height: 1.4;
+  color: grey;
+}
+
+main img {
+  width: 350px;
+  height: 456px;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.price p:first-child {
+  color: hsl(158, 36%, 37%);
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.price p:nth-child(2) {
+  text-decoration: line-through;
+}
+
+button {
+  background-color: hsl(158, 36%, 37%);
+  color: white;
+  padding: 16px 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0 auto;
+}
+
+button img {
+  width: 15.75px;
+  height: 15.75px;
+}
+
+@media (min-width: 600px) {
+   main {
+    flex-direction: row;
+    gap: 30px;
+   }
+
+   img {
+    height: 100%;
+   }
+}
